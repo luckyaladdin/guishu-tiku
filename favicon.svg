@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#1d6a52"/>
+  <rect x="5" y="5" width="54" height="54" rx="12" fill="none" stroke="#f6efdf" stroke-opacity=".55" stroke-width="2"/>
+  <text x="32" y="44" text-anchor="middle" font-family="serif" font-size="36" font-weight="700" fill="#f6efdf">桂</text>
+</svg>
